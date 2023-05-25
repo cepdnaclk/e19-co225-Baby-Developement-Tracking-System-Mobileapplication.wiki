@@ -12,7 +12,7 @@
 * E/19/205 Kumara I.P.S.N.U
 
 ## Table of contents
-  
+  1. >[Our Goal](https://github.com/cepdnaclk/e19-co225-baby-tracking-system#Our-Goal)
 
 
 ## Our Goal,
