@@ -11,6 +11,10 @@
 * E/19/455 Yashan W.V
 * E/19/205 Kumara I.P.S.N.U
 
-### Our Goal,
+## Table of contents
+  
+
+
+## Our Goal,
 
 **_In order to empower parents to make knowledgeable decisions regarding their child's healthcare and to make communication with healthcare professionals easier, we want to provide a seamless and user-friendly platform._**
