@@ -12,9 +12,9 @@
 * E/19/205 Kumara I.P.S.N.U
 
 ## Table of contents
-  1. [[Problem Domain]]
+  1. [[Problem Domain|#problem-domain]]
 
-## Problem Domain
+## Problem Domain {#problem-domain}
 
 The aim is to build a system to track and help manage the development of babies (0 to 5 Years).
 
