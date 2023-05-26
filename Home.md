@@ -13,6 +13,8 @@
 
 ## Table of contents
   1. [Problem Domain](#problem-domain)
+  2. [Our Solution](#our-solution)
+
 
 ## Problem Domain
 
