@@ -25,3 +25,7 @@ The system should be fed with a standard vaccine schedule (government and privat
 
 There should be the ability to note all the extra medicines, vitamins, and other recommendations by public health midwives (PHM) and doctors through this application.  They should be able to search the relevant baby by name or baby Id and check the baby’s history. 
 _**
+
+##Our Solution
+
+**_In order to empower parents to make knowledgeable decisions regarding their child's healthcare and to make communication with healthcare professionals easier, we want to provide a seamless and user-friendly platform._**
