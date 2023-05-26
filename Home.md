@@ -13,7 +13,6 @@
 
 ## Table of contents
   1. >[Problem Domain](https://github.com/cepdnaclk/e19-co225-baby-tracking-system#Problem-Domain)
-  2. >[Our Solution](https://github.com/cepdnaclk/e19-co225-baby-tracking-system#Our-Solution)
 
 
 ## Problem Domain,
