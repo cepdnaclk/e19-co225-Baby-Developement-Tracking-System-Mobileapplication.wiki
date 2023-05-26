@@ -12,7 +12,7 @@
 * E/19/205 Kumara I.P.S.N.U
 
 ## Table of contents
-  1. >[[Problem Domain#Problem Domain]]
+  1. [[Problem Domain]]
 
 
 ## Problem Domain,
