@@ -12,9 +12,9 @@
 * E/19/205 Kumara I.P.S.N.U
 
 ## Table of contents
-  1. [[Problem Domain|#problem-domain]]
+  1. [Problem Domain](#problem-domain)
 
-## Problem Domain {#problem-domain}
+## Problem Domain
 
 The aim is to build a system to track and help manage the development of babies (0 to 5 Years).
 
@@ -27,3 +27,4 @@ There should be the ability to note all the extra medicines, vitamins, and other
 ## Our Solution
 
 In order to empower parents to make knowledgeable decisions regarding their child's healthcare and to make communication with healthcare professionals easier, we want to provide a seamless and user-friendly platform.
+
