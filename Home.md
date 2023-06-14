@@ -30,5 +30,5 @@ There should be the ability to note all the extra medicines, vitamins, and other
 
 In order to empower parents to make knowledgeable decisions regarding their child's healthcare and to make communication with healthcare professionals easier, we want to provide a seamless and user-friendly platform.
 
-![MOBILE APP](https://images.app.goo.gl/nWDPqtF5ukD7tfYE9)
+
 
