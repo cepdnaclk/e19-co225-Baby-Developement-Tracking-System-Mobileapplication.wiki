@@ -108,6 +108,14 @@ Note: Once you have registered and logged in, subsequent logins only require ent
 >- The Language Translator feature provides two selections English and Sinhala.
 
 ### Doctor View
+| ![Image 1](https://github.com/cepdnaclk/e19-co225-Baby-Developement-Tracking-System-Mobileapplication/blob/59b19bcd71607e6af86ac0385ee5c0969e4aac1c/docs/images/Brown%20Aesthetic%20Reminder%20Phone%20Instagram%20Story%20(8).png) | ![Image 2](https://github.com/cepdnaclk/e19-co225-Baby-Developement-Tracking-System-Mobileapplication/blob/59b19bcd71607e6af86ac0385ee5c0969e4aac1c/docs/images/Brown%20Aesthetic%20Reminder%20Phone%20Instagram%20Story%20(12).png) | ![Image 3](https://github.com/cepdnaclk/e19-co225-Baby-Developement-Tracking-System-Mobileapplication/blob/59b19bcd71607e6af86ac0385ee5c0969e4aac1c/docs/images/Brown%20Aesthetic%20Reminder%20Phone%20Instagram%20Story%20(11).png) |
+| --- | --- | --- |
+
+### Midwife's View
+| ![Image 1](https://github.com/cepdnaclk/e19-co225-Baby-Developement-Tracking-System-Mobileapplication/blob/c5311d92b9ced176f3d985a4f1644ad023a4a8b2/docs/images/Brown%20Aesthetic%20Reminder%20Phone%20Instagram%20Story%20(10).png) | ![Image 2](https://github.com/cepdnaclk/e19-co225-Baby-Developement-Tracking-System-Mobileapplication/blob/c5311d92b9ced176f3d985a4f1644ad023a4a8b2/docs/images/Brown%20Aesthetic%20Reminder%20Phone%20Instagram%20Story%20(9).png) | ![Image 3](https://github.com/cepdnaclk/e19-co225-Baby-Developement-Tracking-System-Mobileapplication/blob/c5311d92b9ced176f3d985a4f1644ad023a4a8b2/docs/images/Brown%20Aesthetic%20Reminder%20Phone%20Instagram%20Story%20(13).png) |
+| --- | --- | --- |
+| Caption 1 | Caption 2 | Caption 3 |
+
 
 ## Frequently Asked Questions (FAQs)
 
