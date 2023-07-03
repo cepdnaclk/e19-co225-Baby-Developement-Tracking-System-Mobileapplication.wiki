@@ -156,15 +156,8 @@ The Midwife's View in the Baby Development Tracking app provides midwives with a
 
 >- Tap on the extra button to view or update the vaccination information and weight and height information.
 >- To update vaccination details enter the relevant details, such as the vaccine name, date administered, and place.
->- Also weight, height and date information can be updated.
-5. Save the changes by tapping the "Save" or "Update" button.
-
-
-1. From the baby's details page, locate the "Weight and Height" section.
-2. Tap on the section to view or update the weight and height information.
-3. You can add new measurements or modify existing ones.
-4. Enter the relevant details, such as the date, weight, and height.
-5. Save the changes by tapping the "Submit" button.
+>- Also you can add new measurements or modify existing ones enter the relevant details, such as the date, weight, and height.
+>- Save the changes by tapping the "Submit" button.
 
 
 ## Frequently Asked Questions (FAQs)
