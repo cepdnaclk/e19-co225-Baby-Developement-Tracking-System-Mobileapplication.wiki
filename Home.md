@@ -8,6 +8,7 @@
   1. [Project Overview](#project-overview)
   2. [Technology Stack and System Architecture](#technology-stack-and-system-architecture)
   3. [Usage Guide](usage-guide)
+  4. [FAQs](frequently-asked-questions-(FAQs))
 
 ## Project Overview
 
@@ -102,7 +103,45 @@ Note: Once you have registered and logged in, subsequent logins only require ent
 **Extras Page**
 >- Access the extras view by tapping on the star button in the navigation bar.
 >- In the extras view, you will find buttons for the Nanny and Language Translator features.
->-  The Nanny feature provides guidance and answers to baby care-related questions. 
+>- The Nanny feature provides guidance and answers to baby care-related questions. 
 >- The Language Translator feature provides two selections English and Sinhala.
 
 ### Doctor View
+
+## Frequently Asked Questions (FAQs)
+
+**General Questions**
+> Q: What is the purpose of the Baby Development Tracking application?
+>- The Baby Development Tracking application is designed to help parents, guardians, doctors, and public health midwives track and manage the development of babies from 0 to 5 years old. It provides features such as growth monitoring, vaccination tracking, medication and recommendation management, and user notifications.
+
+> Q: Is the Baby Development Tracking application available on both iOS and Android?
+>- Currently, the Baby Development Tracking application is available only for Android devices.
+
+**Account and Registration**
+
+> Q: Can I use the same account to track multiple babies?
+>- No, currently you can’t register multiple babies under the same account.
+
+> Q: Can I change the email address associated with my account?
+>- Yes, you can change the email address associated with your account. Navigate to the account settings within the app and locate the option to update your email. Follow the provided instructions to change your email address.
+
+> Q: Can I have multiple user accounts linked to the same email address?
+>- No, each user account in the Baby Development Tracking app must have a unique email address associated with it. If you want to create multiple accounts, you will need to use different email addresses for each account.
+
+> Q: Is my personal information and baby's data secure?
+>- Yes, we take the security and privacy of your personal information and baby's data seriously
+
+> Q: Can I share my baby's data with my healthcare provider?
+>- Yes, you can share your baby's data with your healthcare provider if they are registered within the app as a doctor or public health midwife (PHM). They will be able to access the relevant baby's profile and view the growth data, vaccination records, and recommendations. You can control the level of access granted to each healthcare provider within the app's settings.
+
+**Usage and Features**
+> Q: How often should I update my baby's growth details in the app?
+>- It is recommended to update your baby's weight and height regularly, preferably once a month or as advised by your healthcare provider. This will ensure accurate tracking of your baby's growth and timely notifications if any concerns arise.
+
+> Q: Can I customize the vaccination schedule for my baby?
+>- The Baby Development Tracking application provides a standard vaccination schedule based on government and private sources.
+
+**Support and Assistance**
+
+> Q: How can I get technical support or report an issue with the app?
+>- If you encounter any technical issues or have any questions regarding the app, you can reach out to our support team by sending an email to [growinguguide@gmail.com]( growinguguide@gmail.com). We will be happy to assist you and address any concerns.
