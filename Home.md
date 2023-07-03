@@ -1,4 +1,5 @@
-# Welcome to the e19-co225-baby-tracking-system (Mobile Application)
+# Welcome to Growing Up!
+## e19-co225-baby-tracking-system (Mobile Application)
 
 ![Copy of GrowingUp](https://github.com/cepdnaclk/e19-co225-Baby-Developement-Tracking-System-Mobileapplication/assets/109839850/545c858f-4581-4f9c-9c34-b7dfe993d1d0)
 
