@@ -108,9 +108,13 @@ Note: Once you have registered and logged in, subsequent logins only require ent
 >- The Language Translator feature provides two selections English and Sinhala.
 
 ### Doctor View
+
 | ![Image 1](https://github.com/cepdnaclk/e19-co225-Baby-Developement-Tracking-System-Mobileapplication/blob/59b19bcd71607e6af86ac0385ee5c0969e4aac1c/docs/images/Brown%20Aesthetic%20Reminder%20Phone%20Instagram%20Story%20(8).png) | ![Image 2](https://github.com/cepdnaclk/e19-co225-Baby-Developement-Tracking-System-Mobileapplication/blob/59b19bcd71607e6af86ac0385ee5c0969e4aac1c/docs/images/Brown%20Aesthetic%20Reminder%20Phone%20Instagram%20Story%20(12).png) | ![Image 3](https://github.com/cepdnaclk/e19-co225-Baby-Developement-Tracking-System-Mobileapplication/blob/59b19bcd71607e6af86ac0385ee5c0969e4aac1c/docs/images/Brown%20Aesthetic%20Reminder%20Phone%20Instagram%20Story%20(11).png) |
 | --- | --- | --- |
+
+
 The Doctor View in the Baby Development Tracking app provides healthcare professionals with access to relevant baby details and enables them to monitor and update health statuses, vaccination records, and recommendations. This guide will walk you through the key features and functionalities available in the Doctor View.
+
 **Login to Doctor View**
 >- Launch the Baby Development Tracking app on your device.
 >- Upon successful login, you will be prompted to enter your name and mobile number.
@@ -120,7 +124,7 @@ The Doctor View in the Baby Development Tracking app provides healthcare profess
 >- In the Doctor View, you will see a list of registered babies.
 >- Tap on the name of a specific baby to view their details.
 >- The baby's details page will display information such as name, age, gender, weight, height, and vaccination records.
->- dive through the page to review the baby's growth history and previous health assessments.
+>- dive into the page to review the baby's growth history and previous health assessments.
 
 **Updating Medication Information**
 >- Tap the extra button from the navigation bar.
@@ -132,6 +136,35 @@ The Doctor View in the Baby Development Tracking app provides healthcare profess
 | ![Image 1](https://github.com/cepdnaclk/e19-co225-Baby-Developement-Tracking-System-Mobileapplication/blob/c5311d92b9ced176f3d985a4f1644ad023a4a8b2/docs/images/Brown%20Aesthetic%20Reminder%20Phone%20Instagram%20Story%20(10).png) | ![Image 2](https://github.com/cepdnaclk/e19-co225-Baby-Developement-Tracking-System-Mobileapplication/blob/c5311d92b9ced176f3d985a4f1644ad023a4a8b2/docs/images/Brown%20Aesthetic%20Reminder%20Phone%20Instagram%20Story%20(9).png) | ![Image 3](https://github.com/cepdnaclk/e19-co225-Baby-Developement-Tracking-System-Mobileapplication/blob/c5311d92b9ced176f3d985a4f1644ad023a4a8b2/docs/images/Brown%20Aesthetic%20Reminder%20Phone%20Instagram%20Story%20(13).png) |
 | --- | --- | --- |
 
+
+The Midwife's View in the Baby Development Tracking app provides midwives with access to relevant baby details and enables them to monitor and update vaccination records, weight, and height information. This guide will walk you through the key features and functionalities available in the Midwife's View.
+
+**Login to Midwife's View**
+
+>- Launch the Baby Development Tracking app on your device.
+>- Log in to your account using your registered email address.
+>- Upon successful login, you will be prompted to enter your name and mobile number.
+>- After providing your name and mobile number, you will be redirected to the list of registered babies.
+
+**Select a Baby**
+
+>- From the list of registered babies, tap on the name of a specific baby to view their details.
+>- The baby's details page will display information such as name, age, gender, weight, height, and vaccination records.
+>- Dive into the page to review the baby's growth history and previous health assessments.
+
+**Update Vaccination Records and Weight, Height Information**
+
+>- Tap on the extra button to view or update the vaccination information and weight and height information.
+>- To update vaccination details enter the relevant details, such as the vaccine name, date administered, and place.
+>- Also weight, height and date information can be updated.
+5. Save the changes by tapping the "Save" or "Update" button.
+
+
+1. From the baby's details page, locate the "Weight and Height" section.
+2. Tap on the section to view or update the weight and height information.
+3. You can add new measurements or modify existing ones.
+4. Enter the relevant details, such as the date, weight, and height.
+5. Save the changes by tapping the "Submit" button.
 
 
 ## Frequently Asked Questions (FAQs)
