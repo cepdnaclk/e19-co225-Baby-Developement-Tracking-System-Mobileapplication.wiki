@@ -110,11 +110,28 @@ Note: Once you have registered and logged in, subsequent logins only require ent
 ### Doctor View
 | ![Image 1](https://github.com/cepdnaclk/e19-co225-Baby-Developement-Tracking-System-Mobileapplication/blob/59b19bcd71607e6af86ac0385ee5c0969e4aac1c/docs/images/Brown%20Aesthetic%20Reminder%20Phone%20Instagram%20Story%20(8).png) | ![Image 2](https://github.com/cepdnaclk/e19-co225-Baby-Developement-Tracking-System-Mobileapplication/blob/59b19bcd71607e6af86ac0385ee5c0969e4aac1c/docs/images/Brown%20Aesthetic%20Reminder%20Phone%20Instagram%20Story%20(12).png) | ![Image 3](https://github.com/cepdnaclk/e19-co225-Baby-Developement-Tracking-System-Mobileapplication/blob/59b19bcd71607e6af86ac0385ee5c0969e4aac1c/docs/images/Brown%20Aesthetic%20Reminder%20Phone%20Instagram%20Story%20(11).png) |
 | --- | --- | --- |
+The Doctor View in the Baby Development Tracking app provides healthcare professionals with access to relevant baby details and enables them to monitor and update health statuses, vaccination records, and recommendations. This guide will walk you through the key features and functionalities available in the Doctor View.
+**Login to Doctor View**
+>- Launch the Baby Development Tracking app on your device.
+>- Upon successful login, you will be prompted to enter your name and mobile number.
+>- Then you will be redirected to the list of registered babies.
+
+**Select a Baby**
+>- In the Doctor View, you will see a list of registered babies.
+>- Tap on the name of a specific baby to view their details.
+>- The baby's details page will display information such as name, age, gender, weight, height, and vaccination records.
+>- dive through the page to review the baby's growth history and previous health assessments.
+
+**Updating Medication Information**
+>- Tap the extra button from the navigation bar.
+>- You can add new medication updates to the baby.
+>- Enter the relevant details, such as the medication name, dosage, and date.
+>- Save the changes by tapping the "Submit" button.
 
 ### Midwife's View
 | ![Image 1](https://github.com/cepdnaclk/e19-co225-Baby-Developement-Tracking-System-Mobileapplication/blob/c5311d92b9ced176f3d985a4f1644ad023a4a8b2/docs/images/Brown%20Aesthetic%20Reminder%20Phone%20Instagram%20Story%20(10).png) | ![Image 2](https://github.com/cepdnaclk/e19-co225-Baby-Developement-Tracking-System-Mobileapplication/blob/c5311d92b9ced176f3d985a4f1644ad023a4a8b2/docs/images/Brown%20Aesthetic%20Reminder%20Phone%20Instagram%20Story%20(9).png) | ![Image 3](https://github.com/cepdnaclk/e19-co225-Baby-Developement-Tracking-System-Mobileapplication/blob/c5311d92b9ced176f3d985a4f1644ad023a4a8b2/docs/images/Brown%20Aesthetic%20Reminder%20Phone%20Instagram%20Story%20(13).png) |
 | --- | --- | --- |
-| Caption 1 | Caption 2 | Caption 3 |
+
 
 
 ## Frequently Asked Questions (FAQs)
