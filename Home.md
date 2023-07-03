@@ -7,8 +7,9 @@
 ## Table of contents
   1. [Project Overview](#project-overview)
   2. [Technology Stack and System Architecture](#technology-stack-and-system-architecture)
-  3. [Usage Guide](usage-guide)
-  4. [FAQs](frequently-asked-questions-(FAQs))
+  3. [Usage Guide](#usage-guide)
+  4. [FAQs](#frequently-asked-questions-faqs)
+
 
 ## Project Overview
 
